@@ -403,7 +403,7 @@ const members = [
     instagram: "N/A",
     status: "HIATUS",
     tags: ["flex"],
-    img: "assets/img/l.jpg",
+    img: "assets/img/L.jpg",
     facts: ["Add fact 1 here."]
   },
   {
@@ -419,7 +419,7 @@ const members = [
     instagram: "jneayyy",
     status: "ACTIVE",
     tags: ["core"],
-    img: "assets/img/jannah.jpg",
+    img: "assets/img/Jannah.jpg",
     facts: [
       "Her favourite color is blue like the sky.",
       "She can speak Malay, English, Kelantan (in dark way).",
@@ -490,7 +490,7 @@ const members = [
     instagram: "N/A",
     status: "HIATUS",
     tags: ["flex"],
-    img: "assets/img/marsha.jpg",
+    img: "assets/img/Marsha.jpg",
     facts: ["Add fact 1 here."]
   },
   {
@@ -506,7 +506,7 @@ const members = [
     instagram: "N/A",
     status: "HIATUS",
     tags: ["flex"],
-    img: "assets/img/khai.jpg",
+    img: "assets/img/Khai.jpg",
     facts: ["Add fact 1 here."]
   },
   {
@@ -522,7 +522,7 @@ const members = [
     instagram: "N/A",
     status: "HIATUS",
     tags: ["flex"],
-    img: "assets/img/amal.jpg",
+    img: "assets/img/Amal.jpg",
     facts: ["Add fact 1 here."]
   },
   {
@@ -538,7 +538,7 @@ const members = [
     instagram: "N/A",
     status: "HIATUS",
     tags: ["flex"],
-    img: "assets/img/shido.jpg",
+    img: "assets/img/Shido.jpg",
     facts: ["Add fact 1 here."]
   }
 ];
